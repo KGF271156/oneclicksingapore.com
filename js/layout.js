@@ -72,8 +72,7 @@
       '<a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Singapore</a>' +
       '<nav class="main-nav" aria-label="Main">' + links() + '</nav>' +
       '<div class="header-actions">' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-outline">' + esc(T('Sign in')) + '</a>' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-primary">' + esc(T('Create my Singapore')) + '</a>' +
+      '<a href="' + ROOT + 'noticeboard.html" class="btn btn-primary">' + esc(T('Notice Board')) + '</a>' +
       '</div>' +
       '<button class="nav-toggle" aria-label="' + esc(T('Menu')) + '" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
