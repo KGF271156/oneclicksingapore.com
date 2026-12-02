@@ -77,7 +77,7 @@
       '</div>' +
       '<button class="nav-toggle" aria-label="' + esc(T('Menu')) + '" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
-      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '</nav>' +
+      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '<a href="' + ROOT + 'noticeboard.html"' + (/noticeboard\.html$/.test(here) ? ' class="is-active" aria-current="page"' : '') + '>' + esc(T('Notice Board')) + '</a>' + '</nav>' +
       '</header>';
   }
   function footerHTML() {
@@ -86,7 +86,7 @@
       '<div class="footer-brand"><a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Singapore</a>' +
       '<p>' + esc(T('A live digital window into every region, town and community of Singapore, and Singaporeans around the world.')) + '</p></div>' +
       '<div><h5>' + esc(T('Explore')) + '</h5><ul><li><a href="' + ROOT + 'regions/index.html">' + esc(T('Regions')) + '</a></li><li><a href="' + ROOT + 'news.html">' + esc(T('News')) + '</a></li><li><a href="' + ROOT + 'live-singapore.html">' + esc(T('Live Singapore')) + '</a></li></ul></div>' +
-      '<div><h5>' + esc(T('Singapore Abroad')) + '</h5><ul><li><a href="' + ROOT + 'lobang.html">' + esc(T('Lobang')) + '</a></li><li><a href="' + ROOT + 'toolkit.html">' + esc(T('Toolkit')) + '</a></li><li><a href="' + ROOT + 'communities.html">' + esc(T('Communities')) + '</a></li></ul></div>' +
+      '<div><h5>' + esc(T('Singapore Abroad')) + '</h5><ul><li><a href="' + ROOT + 'lobang.html">' + esc(T('Lobang')) + '</a></li><li><a href="' + ROOT + 'toolkit.html">' + esc(T('Toolkit')) + '</a></li><li><a href="' + ROOT + 'communities.html">' + esc(T('Communities')) + '</a></li><li><a href="' + ROOT + 'noticeboard.html">' + esc(T('Notice Board')) + '</a></li></ul></div>' +
       '<div><h5>' + esc(T('Home, wherever you are')) + '</h5><ul><li><a href="' + ROOT + 'makan.html">' + esc(T('Makan')) + '</a></li><li><a href="' + ROOT + 'culture.html">' + esc(T('Culture')) + '</a></li><li><a href="' + ROOT + 'events.html">' + esc(T('Events')) + '</a></li><li><a href="' + ROOT + 'visit-singapore.html">' + esc(T('Visit Singapore')) + '</a></li></ul></div>' +
       '</div>' +
       '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + ' OneClick Singapore · <a href="mailto:info@oneclicksingapore.com">info@oneclicksingapore.com</a> · <a href="https://one-click-world.com" target="_blank" rel="noopener">Part of OneClick World</a></span>' +

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diaspora Notice Board | OneClick Singapore</title>
+<meta name="description" content="The OneClick Singapore Notice Board: questions, news, events and hellos from Singaporeans around the world.">
+<link rel="stylesheet" href="css/style.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N9K93HVH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+</head>
+<body>
+
+<script src="js/layout.js"></script>
+
+<div class="crumb wrap"><a href="index.html">Home</a> / <a href="communities.html">Communities</a> / Notice Board</div>
+<section class="hero" style="padding:48px 0 44px;">
+  <div class="wrap">
+    <div class="hero__eyebrow-flag">JOIN IN</div>
+    <h1 style="font-size:clamp(32px,4.5vw,48px);max-width:none;">Diaspora Notice Board</h1>
+    <p class="hero__tagline">Ask a question, share some news, or find each other. Looking for Singaporeans in a new city, where to get proper laksa or chicken rice abroad, a good lobang to share, or people from your old estate? Post it here and Singaporeans around the world can answer.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="nb-layout">
+
+      <div class="card nb-form-card" id="post">
+        <h3>Post on the board</h3>
+        <form id="nb-form" class="nb-form" novalidate>
+          <div class="field">
+            <label for="nbName">Your name</label>
+            <input type="text" id="nbName" name="nbName" maxlength="60" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="nbCountry">Where are you? <span class="hint">(city and country)</span></label>
+            <input type="text" id="nbCountry" name="nbCountry" maxlength="60" placeholder="e.g. London, UK" required>
+          </div>
+          <div class="field">
+            <label for="nbTopic">What kind of post?</label>
+            <select id="nbTopic" name="nbTopic">
+              <option value="Question">Question</option>
+              <option value="Notice">Notice</option>
+              <option value="Event">Event</option>
+              <option value="Looking for">Looking for</option>
+              <option value="Family history">Family history</option>
+              <option value="Say hello" selected>Say hello</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="nbMessage">Your message</label>
+            <textarea id="nbMessage" name="nbMessage" rows="6" maxlength="3000" required></textarea>
+          </div>
+          <div class="field">
+            <label for="nbEmail">Your email <span class="hint">(optional, never shown on the board)</span></label>
+            <input type="email" id="nbEmail" name="nbEmail" maxlength="120" autocomplete="email">
+          </div>
+          <div class="nb-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+          <button type="submit" class="btn btn--primary">Post to the board</button>
+          <p id="nb-status" class="nb-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="nb-rules-box">
+          <strong>House rules</strong>
+          <ul class="nb-rules">
+            <li>Be kind. Disagree politely.</li>
+            <li>No adverts, spam or selling.</li>
+            <li>Don't post anyone else's private details, or your own phone number or address.</li>
+            <li>Posts appear straight away. We remove anything that breaks these rules.</li>
+          </ul>
+          <p class="nb-rules">Your name, location and message are public. See the <a href="#privacy">privacy note</a> below. To report a post, email <a href="mailto:info@oneclickireland.com">info@oneclickireland.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="nb-posts">
+        <a href="#post" class="btn btn--primary nb-write-link">Write a post</a>
+        <div id="nb-filters" class="nb-filters"></div>
+        <div id="nb-list"><p class="nb-empty">Loading the notice board...</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="privacy">
+  <div class="wrap nb-privacy">
+    <h2>Privacy</h2>
+    <p><strong>What is published.</strong> Notice Board posts appear publicly on this website shortly after you post them, together with the name and location you give. If you give your email address, it is sent privately to us and never published; we only use it to reply about your post if needed.</p>
+    <p><strong>Moderation.</strong> We are notified of every post and remove anything that is spam, abusive, unlawful or breaks the house rules. If you would like a post of yours removed, email <a href="mailto:info@oneclickireland.com">info@oneclickireland.com</a>.</p>
+    <p><strong>Who handles your data.</strong> We use Make.com to process posts and publish them to the website, and GitHub / GitHub Pages to host the website, including published posts. OneClick Singapore is part of the OneClick network, run by OneClick Ireland.</p>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/main.js"></script>
+<script src="js/noticeboard.js"></script>
+</body>
+</html>
